@@ -1,0 +1,14 @@
+# Data (not distributed with the repo)
+data/*.csv
+
+# Kaggle submissions / generated outputs
+outputs/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
